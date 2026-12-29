@@ -39,7 +39,7 @@ export function useMeshtasticConnection(): UseMeshtasticConnectionReturn {
 		try {
 			// Generate a random ID for the device
 			const id: number = Math.floor(Math.random() * 1e9);
-			// Create a new TransportHTTP instance, this was desinged to be agonist of the connnection method, and connect 
+			// Create a new TransportHTTP instance, this was designed to be agnostic of the connection method, and connect 
 			// with the provided IP and TLS settings
 			const transport: TransportHTTP = await TransportHTTP.create(ip, tls);
 			// Create a new MeshDevice instance with the provided IP and TLS settings
