@@ -72,7 +72,7 @@ We welcome contributions from the community! If you have a useful Meshtastic cod
 1. Fork this repository.
 2. Create a new branch for your feature or bug fix (`git checkout -b feature/your-feature-name`).
 3. Add your code examples, ensuring they are well-commented and include a clear `README.md` with setup and usage instructions.
-4. Commit your changes (`git commit -m 'feat: Add new awesome example`).
+4. Commit your changes (`git commit -m 'feat: Add new awesome example'`).
 5. Push to your branch (`git push origin feature/your-feature-name`).
 6. Open a Pull Request against the `main` branch of this repository.
 Please ensure your code adheres to good practices and is thoroughly tested.
@@ -91,4 +91,4 @@ This project is licensed under the GNU v3 License - see the LICENSE file for det
 
 - Meshtastic Discord: https://discord.gg/meshtastic
 
-We hope these examples help you get started with your Meshtastic projects!ted with your Meshtastic projects!
+We hope these examples help you get started with your Meshtastic projects!
